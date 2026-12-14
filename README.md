@@ -5,7 +5,6 @@ An AI-powered Email Spam Classification System built using Python, TF-IDF Vector
 ## 🚀 Project Overview
 
 Email spam is a common problem that exposes users to unwanted messages, phishing attempts, and fraudulent offers.
-
 This project uses Natural Language Processing (NLP) and Machine Learning to automatically identify spam emails.
 
 It compares multiple machine learning algorithms and selects the best-performing model based on F1-score.
